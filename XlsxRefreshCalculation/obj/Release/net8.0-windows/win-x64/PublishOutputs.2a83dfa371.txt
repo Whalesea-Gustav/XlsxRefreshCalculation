@@ -1,0 +1,2 @@
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Release\net8.0-windows\win-x64\publish\XlsxRefreshCaculation.pdb
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Release\net8.0-windows\win-x64\publish\XlsxRefreshCaculation.exe

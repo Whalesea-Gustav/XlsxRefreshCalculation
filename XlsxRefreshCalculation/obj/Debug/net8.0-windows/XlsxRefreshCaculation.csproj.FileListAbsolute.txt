@@ -1,0 +1,17 @@
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\XlsxRefreshCaculation.exe
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\XlsxRefreshCaculation.deps.json
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\XlsxRefreshCaculation.runtimeconfig.json
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\XlsxRefreshCaculation.dll
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\XlsxRefreshCaculation.pdb
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Excel.dll
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.csproj.AssemblyReference.cache
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.GeneratedMSBuildEditorConfig.editorconfig
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.AssemblyInfoInputs.cache
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.AssemblyInfo.cs
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.csproj.CoreCompileInputs.cache
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefr.4297C099.Up2Date
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.dll
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\refint\XlsxRefreshCaculation.dll
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.pdb
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\XlsxRefreshCaculation.genruntimeconfig.cache
+T:\Projects\XlsxRefreshCaculation\XlsxRefreshCaculation\obj\Debug\net8.0-windows\ref\XlsxRefreshCaculation.dll

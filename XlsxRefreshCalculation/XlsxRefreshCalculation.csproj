@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>false</UseWindowsForms>
+
+        <!-- 单文件发布配置 -->
+        <PublishSingleFile>true</PublishSingleFile>
+        <SelfContained>true</SelfContained>
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <!-- 禁用代码裁剪：UAssetAPI 使用反射，裁剪会导致运行时错误 -->
+        <PublishTrimmed>false</PublishTrimmed>
+        <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Excel Interop - 嵌入互操作类型 -->
+        <PackageReference Include="Microsoft.Office.Interop.Excel" Version="15.0.4795.1001">
+            <EmbedInteropTypes>true</EmbedInteropTypes>
+        </PackageReference>
+
+        <PackageReference Include="MicrosoftOfficeCore" Version="15.0.0" NoWarn="NU1701" />
+        
+        <!-- 添加缺失的 Office Core 依赖 -->
+        <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+        
+        <PackageReference Include="System.CommandLine" Version="2.0.0-beta4.22272.1" />
+    </ItemGroup>
+    
+</Project>
